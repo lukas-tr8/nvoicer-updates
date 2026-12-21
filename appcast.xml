@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>nvoicer</title>
+    <language>de</language>
+    <item>
+      <title>Version 0.6.0</title>
+      <pubDate>Mon, 21 Dec 2026 16:39:51 +0000</pubDate>
+      <sparkle:version>0.6.0</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;Neu&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Windows: „Senden …“ öffnet dein Mailprogramm mit angehängtem PDF oder den WhatsApp-Chat, oder kopiert den Text und zeigt das PDF im Explorer&lt;/li&gt;&lt;li&gt;„Alle Daten löschen“ unter Mehr → Gefahrenzone: zum Neuanfangen nach einem Test, mit Bestätigung durch das Wort LÖSCHEN und Backup vorher (Pflicht, solange es Rechnungen gibt)&lt;/li&gt;&lt;li&gt;PDF-Vorschau direkt im Fenster für Entwürfe, Rechnungen, Angebote und Mahnschreiben, mit Herunterladen, Senden und Öffnen im PDF-Programm&lt;/li&gt;&lt;li&gt;Windows: automatische Updates, nvoicer sucht täglich nach einer neuen Version und installiert sie auf Klick&lt;/li&gt;&lt;li&gt;Jede Version gibt es jetzt auch als Windows-Installer zum Herunterladen&lt;/li&gt;&lt;li&gt;„Senden …“ für Rechnungen und Angebote: E-Mail über dein Mailprogramm, WhatsApp, Teilen-Menü (AirDrop, Nachrichten) oder Text kopieren, mit Kurznachricht-Vorlage, Handynummer beim Kunden und Rücknahme am selben Tag&lt;/li&gt;&lt;li&gt;Windows: Menüleiste mit Strg-Tastenkürzeln, Hilfe mit den passenden Kürzeln&lt;/li&gt;&lt;li&gt;nvoicer für Windows als Testversion mit Installer&lt;/li&gt;&lt;li&gt;Mac-App aktualisiert sich selbst: täglich prüfen, auf Klick installieren, „Nach Updates suchen …“ im Menü; vor jeder neuen Version sichert sie alle Daten, und sie braucht jetzt mindestens macOS 12&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Verbessert&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Eingaben werden genauer geprüft: PLZ, USt-IdNr. mit Prüfziffer und Leitweg-ID; dazu Hinweise, die nicht aufhalten, bei ungewöhnlicher Steuernummer, BIC, Steuersatz, Zahlungsziel, Skonto, Rechnungs- und Leistungsdatum und bei doppelten Kunden&lt;/li&gt;&lt;li&gt;Vorbereitung für eine Windows-Version: nvoicer läuft im Kern jetzt auch unter Windows&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Behoben&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;„1.500“ in Preisen, Mengen und Beträgen gilt als 1.500 und nicht mehr als 1,50&lt;/li&gt;&lt;li&gt;Die App reagiert wieder flüssig und friert beim schnellen Klicken, im Menü oder beim Verschieben des Fensters nicht mehr ein&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/nvoicer-updates/releases/download/v0.6.0/nvoicer-0.6.0.dmg" length="41742490" type="application/octet-stream" sparkle:edSignature="XulfCqFDc9X3QzIw6x2XIoY667+PHRs9opcmsxR6l5rOcfhPJ8M9qC9FbkeADEfYJFugn6y2RRcGlZkjSX0RBw==" />
+    </item>
+  </channel>
+</rss>
