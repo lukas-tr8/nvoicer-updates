@@ -29,7 +29,7 @@ Für die Anmeldung speichern wir deine E-Mail-Adresse, das Ende der Testphase un
 | Mac | [nvoicer.dmg](https://github.com/lukas-tr8/nvoicer-updates/releases/latest/download/nvoicer.dmg) | Mac mit Apple-Chip (M1 oder neuer), macOS 12 oder neuer |
 | Windows | [nvoicer-setup.exe](https://github.com/lukas-tr8/nvoicer-updates/releases/latest/download/nvoicer-setup.exe) | Windows 10 oder 11, 64 Bit |
 
-Ältere Versionen und die Änderungen jeder Version stehen unter [Releases](https://github.com/lukas-tr8/nvoicer-updates/releases). Einträge mit „Pre-release“ sind Testbauten und nicht für den Alltag gedacht.
+Hier gibt es immer nur die aktuelle Version. Was sich geändert hat, steht unter [Releases](https://github.com/lukas-tr8/nvoicer-updates/releases) und in der App unter Hilfe → „Was ist neu“.
 
 ## Installieren
 
