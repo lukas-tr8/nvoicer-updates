@@ -4,6 +4,17 @@
     <title>nvoicer</title>
     <language>de</language>
     <item>
+      <title>Version 0.7.0</title>
+      <pubDate>Wed, 23 Dec 2026 13:55:40 +0000</pubDate>
+      <sparkle:version>0.7.0</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <description>&lt;!DOCTYPE html&gt;&lt;html lang="de"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;style&gt;html{color-scheme:light}body{background:#fff;color:#1f1f1f;font:13px 'Segoe UI',sans-serif;margin:10px}h3{font-size:14px;margin:10px 0 4px}ul{margin:0;padding-left:20px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h3&gt;Neu&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;„Neuer Absender“ unter Mehr → Stammdaten: weitere Absender anlegen, zum Beispiel privat neben dem Gewerbe, und gleich ein Profil dazu; Auswahl und Liste zeigen, welcher Absender zu welchem Profil gehört&lt;/li&gt;&lt;li&gt;Anmeldung mit deiner E-Mail-Adresse und einem Code: 30 Tage alles testen, danach kannst du deine Daten weiter ansehen und exportieren. Wer nvoicer schon nutzt, hat 14 Tage Zeit, sich anzumelden. Rechnungen und Kunden bleiben auf deinem Rechner&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Behoben&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;„Prüfen“ meldet keine fehlenden Rechnungsnummern mehr, wenn sich zwei Profile ein Nummernschema teilen; auch der Import einer solchen Export-Datei klappt jetzt&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/nvoicer-updates/releases/download/v0.7.0/nvoicer-0.7.0-setup.exe" length="34416876" type="application/octet-stream" sparkle:edSignature="BNH6Cl8XJz66C/vsBzNqe6/nYGv0xDYj+X7Eza7re0ZI5JjmTt9zaJ5E/wDkKmwQFPzi39KDCi7PaOlAcBHsCA==" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS" />
+    </item>
+    <item>
       <title>Version 0.6.0</title>
       <pubDate>Mon, 21 Dec 2026 16:39:57 +0000</pubDate>
       <sparkle:version>0.6.0</sparkle:version>
