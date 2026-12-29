@@ -4,16 +4,14 @@
     <title>nvoicer</title>
     <language>de</language>
     <item>
-      <title>Version 0.7.1</title>
-      <pubDate>Mon, 28 Dec 2026 08:55:09 +0000</pubDate>
-      <sparkle:version>0.7.1</sparkle:version>
-      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <title>Version 0.8.0</title>
+      <pubDate>Tue, 29 Dec 2026 15:42:25 +0000</pubDate>
+      <sparkle:version>0.8.0</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;Verbessert&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Das Kürzel für die Rechnungsnummer darf Bindestriche enthalten und bis zu 12 Zeichen lang sein, zum Beispiel RE-FB für RE-FB-2026-0001&lt;/li&gt;&lt;li&gt;Zwei Profile dürfen denselben Namen im Briefkopf haben; in Auswahl und Listen steht dann das Kürzel dahinter&lt;/li&gt;&lt;li&gt;Absender heißen „geschäftlich“ statt „gewerblich“, das passt auch für Freiberufler; beim Profil steht jetzt, wo du den Absender änderst&lt;/li&gt;&lt;li&gt;Konto: ein angemeldetes iPhone erscheint in der Geräteliste als „iPhone“&lt;/li&gt;&lt;li&gt;Konto: ein auf dem iPhone gekauftes Abo gilt auch auf Mac und PC, die Kontoseite zeigt, was du hast und bis wann&lt;/li&gt;&lt;/ul&gt;
-&lt;h3&gt;Behoben&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Wird an zwei Stellen gleichzeitig gespeichert, geht nichts mehr verloren, zum Beispiel ein Zahlungseingang; nvoicer wartet kurz, statt sofort abzubrechen&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/lukas-tr8/nvoicer-updates/releases/download/v0.7.1/nvoicer-0.7.1.dmg" length="45857180" type="application/octet-stream" sparkle:edSignature="5hlqIAIHoMdrxOwHlc6aRXkWOsKbdJWNdB6AKvgwyggp0p8aCT/6LpTVJcaUeV4fpDIw9UdgaZKazvKNXIoCBw==" />
+&lt;ul&gt;&lt;li&gt;Konto: ein Siegel und eine Liste zeigen, was mit deinem Kauf freigeschaltet ist. Käufe, Zahlungsmittel und Rechnungen öffnest du von dort ohne neuen Code im Browser&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/nvoicer-updates/releases/download/v0.8.0/nvoicer-0.8.0.dmg" length="45877637" type="application/octet-stream" sparkle:edSignature="CjuwkEyUT6ZunRT+hCMss6WT62IiRwlaeT6rM7RVHnq4g0cuORcCM6WQuxOfNVZ4nLWLhCJwEYEe3QVR6/4mDg==" />
     </item>
   </channel>
 </rss>
