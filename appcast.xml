@@ -4,14 +4,16 @@
     <title>nvoicer</title>
     <language>de</language>
     <item>
-      <title>Version 0.8.0</title>
-      <pubDate>Tue, 29 Dec 2026 15:42:25 +0000</pubDate>
-      <sparkle:version>0.8.0</sparkle:version>
-      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <title>Version 0.9.0</title>
+      <pubDate>Sat, 02 Jan 2027 12:24:17 +0000</pubDate>
+      <sparkle:version>0.9.0</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Verbessert&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Konto: ein Siegel und eine Liste zeigen, was mit deinem Kauf freigeschaltet ist. Käufe, Zahlungsmittel und Rechnungen öffnest du von dort ohne neuen Code im Browser&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/lukas-tr8/nvoicer-updates/releases/download/v0.8.0/nvoicer-0.8.0.dmg" length="45877637" type="application/octet-stream" sparkle:edSignature="CjuwkEyUT6ZunRT+hCMss6WT62IiRwlaeT6rM7RVHnq4g0cuORcCM6WQuxOfNVZ4nLWLhCJwEYEe3QVR6/4mDg==" />
+      <description>&lt;h3&gt;Neu&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Die Startseite zeigt auf einen Blick, was noch aussteht, was zu erledigen ist und woher dein Umsatz kommt: je Monat als Balken, nach Kunden, Profilen und Status als Ring&lt;/li&gt;&lt;li&gt;Die Rechnungsliste filtert auch nach „Noch nicht fällig“&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Verbessert&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Neues Aussehen: frischere Farben, die Bereiche links in einer Seitenleiste und „Mehr“ übersichtlich in Gruppen mit farbigen Symbolen&lt;/li&gt;&lt;li&gt;Konto: die Liste der Funktionen sagt jetzt, dass die iPhone-App erst noch in den App Store kommt&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/nvoicer-updates/releases/download/v0.9.0/nvoicer-0.9.0.dmg" length="45916510" type="application/octet-stream" sparkle:edSignature="zgRbiI/pKJuYp+serGTE/EIjf+0f+AbH9qNTssFIy63PqbIbQsyRUkD1Tm8KQLHWn+/PvRJtmF28OqxWtKj0Cw==" />
     </item>
   </channel>
 </rss>
