@@ -4,13 +4,15 @@
     <title>nvoicer</title>
     <language>de</language>
     <item>
-      <title>Version 0.8.0</title>
-      <pubDate>Tue, 29 Dec 2026 15:42:32 +0000</pubDate>
-      <sparkle:version>0.8.0</sparkle:version>
-      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
-      <description>&lt;!DOCTYPE html&gt;&lt;html lang="de"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;style&gt;html{color-scheme:light}body{background:#fff;color:#1f1f1f;font:13px 'Segoe UI',sans-serif;margin:10px}h3{font-size:14px;margin:10px 0 4px}ul{margin:0;padding-left:20px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h3&gt;Verbessert&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Konto: ein Siegel und eine Liste zeigen, was mit deinem Kauf freigeschaltet ist. Käufe, Zahlungsmittel und Rechnungen öffnest du von dort ohne neuen Code im Browser&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</description>
-      <enclosure url="https://github.com/lukas-tr8/nvoicer-updates/releases/download/v0.8.0/nvoicer-0.8.0-setup.exe" length="34429388" type="application/octet-stream" sparkle:edSignature="a440s5xSqWfsN2JbPm7U+dX9sPOLPgrzJDKirQQH1dOL/PhdvBafcq9Fh4aOpJCW8iTcPPHN1KBRrTRTlWJsCg==" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS" />
+      <title>Version 0.9.0</title>
+      <pubDate>Sat, 02 Jan 2027 12:24:24 +0000</pubDate>
+      <sparkle:version>0.9.0</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <description>&lt;!DOCTYPE html&gt;&lt;html lang="de"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;style&gt;html{color-scheme:light}body{background:#fff;color:#1f1f1f;font:13px 'Segoe UI',sans-serif;margin:10px}h3{font-size:14px;margin:10px 0 4px}ul{margin:0;padding-left:20px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h3&gt;Neu&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Die Startseite zeigt auf einen Blick, was noch aussteht, was zu erledigen ist und woher dein Umsatz kommt: je Monat als Balken, nach Kunden, Profilen und Status als Ring&lt;/li&gt;&lt;li&gt;Die Rechnungsliste filtert auch nach „Noch nicht fällig“&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Verbessert&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Neues Aussehen: frischere Farben, die Bereiche links in einer Seitenleiste und „Mehr“ übersichtlich in Gruppen mit farbigen Symbolen&lt;/li&gt;&lt;li&gt;Konto: die Liste der Funktionen sagt jetzt, dass die iPhone-App erst noch in den App Store kommt&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/nvoicer-updates/releases/download/v0.9.0/nvoicer-0.9.0-setup.exe" length="34437648" type="application/octet-stream" sparkle:edSignature="1n31R7tg6FeZM9yHRwxzRiMmmleT5WY1OgadnG/q3XN9RO6QVTNxnVhJI6u0HxiCPJ3Ld9f/igI6rr24LHajAA==" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS" />
     </item>
   </channel>
 </rss>
